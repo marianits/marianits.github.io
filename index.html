@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio</title>
+  <meta name="claude:search" content="A one-page software developer CV and portfolio site with a waving 3D lucky cat (maneki-neko) in the hero. Visitors can spin and pet the cat, browse project cards, read experience and contact the developer. Café pink background with an orange, violet, wine and deep plum palette and rounded pill cards." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="nav__logo" href="#top" data-name-initials>✦</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="eyebrow" data-field="role"></p>
+        <h1 data-field="name"></h1>
+        <p class="hero__tagline" data-field="tagline"></p>
+        <div class="hero__cta">
+          <a class="pill pill--blood" href="#work">See my work</a>
+          <a class="pill pill--ghost" href="#contact">Say hello</a>
+        </div>
+      </div>
+      <div class="hero__cat">
+        <canvas id="cat" aria-label="A 3D lucky cat waving at you"></canvas>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h2 class="section__title"><span class="star">✦</span> About</h2>
+      <div class="about">
+        <div class="about__text" data-list="about"></div>
+        <ul class="chips" data-list="skills"></ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2 class="section__title"><span class="star">✦</span> Selected work</h2>
+      <div class="projects" data-list="projects"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h2 class="section__title"><span class="star">✦</span> Experience & education</h2>
+      <ol class="timeline" data-list="experience"></ol>
+      <a class="pill pill--opal" data-cv hidden>Download CV</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h2 class="contact__title">Let's build something<br />lovely together.</h2>
+      <a class="pill pill--fruit pill--big" data-email></a>
+      <ul class="contact__links" data-list="links"></ul>
+    </section>
+  </main>
+
+
+  <script type="module" src="main.js"></script>
+  <script type="module" src="cat.js"></script>
+</body>
+</html>
